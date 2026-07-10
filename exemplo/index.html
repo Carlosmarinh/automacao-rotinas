@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Relatório de Vendas — 01/06/2026 — 25/06/2026</title>
+<style>
+  :root { --bg:#0b0f14; --card:#131a23; --border:#1f2836; --text:#e7edf3; --soft:#a7b4c2; --accent:#38bdf8; --accent2:#2dd4bf; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:'Segoe UI',system-ui,sans-serif; background:var(--bg); color:var(--text); padding:40px 20px; }
+  .wrap { max-width:840px; margin:0 auto; }
+  h1 { font-size:1.6rem; margin:0 0 4px; }
+  .sub { color:var(--soft); margin:0 0 28px; font-size:0.9rem; }
+  .cards { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin-bottom:32px; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:18px; }
+  .card span { display:block; color:var(--soft); font-size:0.78rem; }
+  .card strong { font-size:1.3rem; }
+  h2 { font-size:1.05rem; margin:28px 0 14px; }
+  .bar-row { display:grid; grid-template-columns:130px 1fr 120px; align-items:center; gap:12px; margin-bottom:10px; }
+  .bar-label { font-size:0.85rem; color:var(--soft); }
+  .bar-track { background:var(--border); border-radius:99px; height:12px; overflow:hidden; }
+  .bar-fill { height:100%; background:linear-gradient(90deg,var(--accent),var(--accent2)); border-radius:99px; }
+  .bar-val { font-size:0.85rem; text-align:right; font-variant-numeric:tabular-nums; }
+  table { width:100%; border-collapse:collapse; margin-top:8px; }
+  th,td { text-align:left; padding:10px 12px; border-bottom:1px solid var(--border); font-size:0.9rem; }
+  th { color:var(--soft); font-weight:600; }
+  td:nth-child(2),td:nth-child(3),th:nth-child(2),th:nth-child(3) { text-align:right; }
+  .foot { margin-top:32px; color:#6b7889; font-size:0.78rem; }
+  @media (max-width:640px) { .cards { grid-template-columns:repeat(2,1fr); } .bar-row { grid-template-columns:90px 1fr; } .bar-val { display:none; } }
+</style></head>
+<body><div class="wrap">
+  <h1>Relatório de Vendas</h1>
+  <p class="sub">Período: 01/06/2026 — 25/06/2026 &nbsp;•&nbsp; gerado em 10/07/2026 às 19:17</p>
+  <div class="cards"><div class="card"><span>Faturamento</span><strong>R$ 21.580,00</strong></div><div class="card"><span>Vendas</span><strong>20</strong></div><div class="card"><span>Itens vendidos</span><strong>35</strong></div><div class="card"><span>Ticket médio</span><strong>R$ 1.079,00</strong></div></div>
+  <h2>Faturamento por categoria</h2><div class="bar-row"><span class="bar-label">Serviços</span><div class="bar-track"><div class="bar-fill" style="width:100.0%"></div></div><span class="bar-val">R$ 18.700,00</span></div><div class="bar-row"><span class="bar-label">Software</span><div class="bar-track"><div class="bar-fill" style="width:15.4%"></div></div><span class="bar-val">R$ 2.880,00</span></div>
+  <h2>Ranking de vendedores</h2><div class="bar-row"><span class="bar-label">Ana</span><div class="bar-track"><div class="bar-fill" style="width:100.0%"></div></div><span class="bar-val">R$ 12.040,00</span></div><div class="bar-row"><span class="bar-label">Bruno</span><div class="bar-track"><div class="bar-fill" style="width:40.4%"></div></div><span class="bar-val">R$ 4.860,00</span></div><div class="bar-row"><span class="bar-label">Carla</span><div class="bar-track"><div class="bar-fill" style="width:38.9%"></div></div><span class="bar-val">R$ 4.680,00</span></div>
+  <h2>Produtos</h2>
+  <table><thead><tr><th>Produto</th><th>Qtd.</th><th>Total</th></tr></thead><tbody><tr><td>Consultoria de Automação</td><td>4</td><td>R$ 6.000,00</td></tr><tr><td>Bot de Atendimento</td><td>4</td><td>R$ 3.600,00</td></tr><tr><td>Integração de API</td><td>3</td><td>R$ 3.600,00</td></tr><tr><td>Script Personalizado</td><td>5</td><td>R$ 3.000,00</td></tr><tr><td>Licença Sistema Web</td><td>9</td><td>R$ 2.880,00</td></tr><tr><td>Manutenção Mensal</td><td>10</td><td>R$ 2.500,00</td></tr></tbody></table>
+  <p class="foot">Relatório gerado automaticamente por gerar_relatorio.py</p>
+</div></body></html>
