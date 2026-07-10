@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+# relatório é gerado ao executar o script
+relatorio.html

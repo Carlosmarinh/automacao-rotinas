@@ -1,0 +1,21 @@
+data,produto,categoria,quantidade,valor_unitario,vendedor
+2026-06-01,Consultoria de Automação,Serviços,1,1500.00,Ana
+2026-06-01,Licença Sistema Web,Software,2,320.00,Bruno
+2026-06-02,Bot de Atendimento,Serviços,1,900.00,Ana
+2026-06-03,Manutenção Mensal,Serviços,3,250.00,Carla
+2026-06-04,Licença Sistema Web,Software,1,320.00,Bruno
+2026-06-05,Integração de API,Serviços,1,1200.00,Ana
+2026-06-08,Manutenção Mensal,Serviços,2,250.00,Carla
+2026-06-09,Script Personalizado,Serviços,1,600.00,Bruno
+2026-06-10,Bot de Atendimento,Serviços,2,900.00,Ana
+2026-06-11,Licença Sistema Web,Software,4,320.00,Carla
+2026-06-12,Consultoria de Automação,Serviços,1,1500.00,Bruno
+2026-06-15,Script Personalizado,Serviços,3,600.00,Ana
+2026-06-16,Manutenção Mensal,Serviços,1,250.00,Carla
+2026-06-17,Integração de API,Serviços,1,1200.00,Bruno
+2026-06-18,Bot de Atendimento,Serviços,1,900.00,Carla
+2026-06-19,Licença Sistema Web,Software,2,320.00,Ana
+2026-06-22,Consultoria de Automação,Serviços,2,1500.00,Ana
+2026-06-23,Script Personalizado,Serviços,1,600.00,Bruno
+2026-06-24,Manutenção Mensal,Serviços,4,250.00,Carla
+2026-06-25,Integração de API,Serviços,1,1200.00,Ana
